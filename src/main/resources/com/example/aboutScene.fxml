@@ -5,7 +5,7 @@
 <?import javafx.scene.layout.Pane?>
 <?import javafx.scene.text.Font?>
 
-<Pane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/23" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.controllers.AboutController">
+<Pane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.controllers.AboutController">
    <children>
       <Label layoutX="246.0" layoutY="41.0" text="Névjegy" textFill="#430279">
          <font>
@@ -17,7 +17,7 @@
             <Font size="24.0" />
          </font>
       </Label>
-      <Label layoutX="193.0" layoutY="235.0" text="Szerző: Erős István">
+      <Label layoutX="193.0" layoutY="235.0" text="Szerző: Lengyel István">
          <font>
             <Font size="24.0" />
          </font>
